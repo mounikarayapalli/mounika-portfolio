@@ -240,15 +240,40 @@ const certificatesData = {
     badge: 'Programming',
     badgeColor: '#E85D04',
     title: 'Java Developer Certification',
-    issuerDate: 'Infosys Springboard • <i class="fa-regular fa-calendar"></i> 2024',
+    issuerDate: 'Infosys Springboard • <i class="fa-regular fa-calendar"></i> 2025',
     image: 'assets/certificates/cert_java.png'
   },
-  cert4: {
+  cert_infosys_ai: {
     badge: 'AI',
     badgeColor: '#1a73e8',
-    title: 'Google Cloud: Responsible AI',
-    issuerDate: 'Google Cloud • <i class="fa-regular fa-calendar"></i> 2025',
-    image: 'assets/certificates/Applying AI Principles with Google Cloud.png'
+    title: 'Artificial Intelligence Foundation Certification',
+    issuerDate: 'Infosys Springboard • <i class="fa-regular fa-calendar"></i> 2025',
+    image: 'assets/certificates/cert_infosys_ai.png'
+  },
+  cert_nptel_hci: {
+    badge: 'HCI / UX',
+    badgeColor: '#7A1F5C',
+    title: 'Human Computer Interaction',
+    issuerDate: 'NPTEL (SWAYAM) • IIIT Delhi • <i class="fa-regular fa-calendar"></i> 2026',
+    image: 'assets/certificates/cert_nptel_hci.png'
+  },
+  cert_nptel_blockchain: {
+    badge: 'Blockchain',
+    badgeColor: '#4361EE',
+    title: 'Blockchain and its Applications',
+    issuerDate: 'NPTEL (SWAYAM) • IIT Kharagpur • <i class="fa-regular fa-calendar"></i> 2026',
+    image: 'assets/certificates/cert_nptel_blockchain.png'
+  },
+  cert_hedera: {
+    badge: 'Web3 / Hedera',
+    badgeColor: '#7209B7',
+    title: 'Hedera Certified Professional Suite',
+    issuerDate: 'The Hashgraph Association • <i class="fa-regular fa-calendar"></i> 2026',
+    image: [
+      'assets/certificates/cert_hedera_hcda.png',
+      'assets/certificates/cert_hedera_hcf.png',
+      'assets/certificates/cert_hedera_hbf.png'
+    ]
   }
 };
 
@@ -262,7 +287,34 @@ function openCertModal(certId) {
   
   document.getElementById('cmTitle').textContent = data.title;
   document.getElementById('cmIssuerDate').innerHTML = data.issuerDate;
-  document.getElementById('cmImage').src = data.image;
+  
+  const container = document.getElementById('cmImageContainer');
+  if (container) {
+    container.innerHTML = ''; // Clear container
+    if (Array.isArray(data.image)) {
+      data.image.forEach(imgSrc => {
+        const img = document.createElement('img');
+        img.src = imgSrc;
+        img.alt = data.title;
+        img.style.width = '100%';
+        img.style.borderRadius = '12px';
+        img.style.boxShadow = '0 10px 30px rgba(0,0,0,0.3)';
+        img.style.border = '1px solid rgba(255,255,255,0.1)';
+        img.style.marginBottom = '20px';
+        container.appendChild(img);
+      });
+    } else {
+      const img = document.createElement('img');
+      img.id = 'cmImage';
+      img.src = data.image;
+      img.alt = data.title;
+      img.style.width = '100%';
+      img.style.borderRadius = '12px';
+      img.style.boxShadow = '0 10px 30px rgba(0,0,0,0.3)';
+      img.style.border = '1px solid rgba(255,255,255,0.1)';
+      container.appendChild(img);
+    }
+  }
 
   document.getElementById('certModal').classList.add('active');
   document.body.style.overflow = 'hidden';

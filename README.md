@@ -12,11 +12,14 @@ Welcome to my portfolio! I am a Computer Science & Engineering student specializ
 ---
 
 ## 💼 Experience & Internships
-* **Cloud Infrastructure & DevOps Engineer** | *BlackBucks Group* (May 2026 – Present)
-  * Provisioning secure computing nodes and network topologies on Oracle Cloud Infrastructure (OCI).
-  * Automating CI/CD pipelines and containerizing applications using Docker.
-* **Web Development Trainee** | *NICE Computers* (Nov 2023 – Apr 2024)
-  * Developed responsive, user-friendly frontend interfaces using HTML, CSS, JavaScript, and Bootstrap.
+* **AI Trainee** | *Calibo (Apprenticeship)* (Aug 2026 – Present)
+  * Developing and deploying AI workflows, model integrations, and intelligent pipeline architectures on the Calibo platform.
+* **Cloud Infrastructure & DevOps Engineer** | *Blackbucks Group (Internship)* (May 2026 – Aug 2026)
+  * Provisioned secure Oracle Cloud Infrastructure (OCI) computing nodes, configured network topologies, automated CI/CD pipelines, and containerized applications using Docker.
+* **Java Full Stack Developer** | *EduSkills Foundation (Internship)* (Jun 2026 – Jul 2026)
+  * Developed full-stack applications with Java, Spring Boot, Hibernate, MySQL, HTML, CSS, JavaScript, and Git.
+* **Web Development Trainee** | *Nice Software & Hardware Institute (Internship)* (Nov 2023 – Apr 2024)
+  * Developed responsive, user-friendly frontend web applications using HTML, CSS, JavaScript, and Bootstrap.
 
 ---
 
@@ -55,12 +58,15 @@ An interactive educational platform for software and hardware training courses.
 ---
 
 ## 🏆 Certifications & Achievements
-* **Oracle Cloud Infrastructure 2025 Certified Foundations Associate** (ORACLE University)
-* **Google Cloud: Responsible AI** (Google Cloud)
-* **SAWIT.AI Learnathon - 2024** (Fundamentals of Generative AI)
-* **Python Foundation** (Infosys Springboard)
-* **Java Developer Certification** (Infosys Springboard)
+* **Hedera Certified Professional Suite (HCDA, HCF, HBF)** (The Hashgraph Association, 2026)
+* **Human Computer Interaction** (NPTEL Online Certification - IIIT Delhi, 2026)
+* **Blockchain and its Applications** (NPTEL Online Certification - IIT Kharagpur, 2026)
+* **Oracle Cloud Infrastructure 2025 Certified Foundations Associate** (ORACLE University, 2025)
+* **Artificial Intelligence Foundation Certification** (Infosys Springboard, 2025)
+* **Java Developer Certification** (Infosys Springboard, 2025)
 * **Smart India Hackathon - 2025** (Participant)
+* **Python Foundation** (Infosys Springboard, 2024)
+* **SAWIT.AI Learnathon - 2024** (Fundamentals of Generative AI)
 
 ---
 
@@ -91,6 +97,6 @@ To run the main portfolio site or any of the sub-projects locally:
 
 ## 📬 Contact Details
 * 💼 **LinkedIn**: [rayapalli-mounika](https://www.linkedin.com/in/rayapalli-mounika)
-* 🏆 **Unstop**: [Mounikarayapalli](https://unstop.com/u/Mounikarayapalli)
+* 💻 **GeeksforGeeks**: [rayapallimounika](https://www.geeksforgeeks.org/profile/rayapallimounika)
 * 🐙 **GitHub**: [mounikarayapalli](https://github.com/mounikarayapalli)
 * 📧 **Email**: rayapallymounika@gmail.com
