@@ -5,14 +5,14 @@ Welcome to my portfolio! I am a Computer Science & Engineering student specializ
 ---
 
 ## About Me
-* 🎓 **Education**: Currently pursuing a **B.Tech in Computer Science & Engineering** at Dhanekula Institute of Engineering & Technology (CGPA: 8.4) | Diploma in CSE from VKR & VNB Polytechnic (75.88%).
+* 🎓 **Education**: Currently pursuing a **B.Tech in Computer Science & Engineering** at Dhanekula Institute of Engineering & Technology (CGPA: 8.49) | Diploma in CSE from VKR & VNB Polytechnic (75.88%).
 * 🌟 **Focus Areas**: Artificaial Intelligence & Machine Learning, Computer Vision, Full-Stack Development, and Cloud/DevOps.
 * 💡 **Aspiration**: Building intelligent products that combine creativity and technical usability to make a positive real-world impact.
 
 ---
 
 ## 💼 Experience & Internships
-* **AI Trainee** | *Calibo (Apprenticeship)* (Aug 2026 – Present)
+* **AI Trainee** | *Calibo AI Academy (Apprenticeship)* (Aug 2026 – Present)
   * Developing and deploying AI workflows, model integrations, and intelligent pipeline architectures on the Calibo platform.
 * **Cloud Infrastructure & DevOps Engineer** | *Blackbucks Group (Internship)* (May 2026 – Aug 2026)
   * Provisioned secure Oracle Cloud Infrastructure (OCI) computing nodes, configured network topologies, automated CI/CD pipelines, and containerized applications using Docker.

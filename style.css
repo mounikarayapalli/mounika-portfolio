@@ -1120,6 +1120,11 @@
 }.reveal-right {
   display: flex;
   flex-direction: column;
+}
+@media (min-width: 961px) {
+  .contact-grid .reveal-right {
+    margin-top: -105px;
+  }
 }.contact-info-block {
   padding-top: 6px;
 }.contact-info-block h3 {
@@ -1316,13 +1321,17 @@
   gap: 28px;
   list-style: none;
   margin-bottom: 30px;
-}.footer-links a {
+}.footer-links a,
+.footer-links a:visited {
   font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.65) !important;
   text-decoration: none;
   transition: color 0.3s;
-}.footer-links a:hover {
-  color: var(--card-lavender);
+}
+.footer-links a:hover,
+.footer-links a:focus,
+.footer-links a:active {
+  color: var(--card-lavender) !important;
 }.footer-social {
   display: flex;
   justify-content: center;
@@ -1604,9 +1613,17 @@
   background: var(--accent-rose);
 }[data-theme="dark"] .footer-logo,
 [data-theme="dark"] .footer-tagline,
-[data-theme="dark"] .footer-links a,
 [data-theme="dark"] .footer-copy {
   color: #f5f5f5;
+}
+[data-theme="dark"] .footer-links a,
+[data-theme="dark"] .footer-links a:visited {
+  color: #f5f5f5 !important;
+}
+[data-theme="dark"] .footer-links a:hover,
+[data-theme="dark"] .footer-links a:focus,
+[data-theme="dark"] .footer-links a:active {
+  color: #E5B8F4 !important;
 }[data-theme="dark"] .footer-social a {
   border-color: rgba(255, 255, 255, 0.2);
   color: #f5f5f5;
@@ -2396,8 +2413,8 @@
 /* Mobile Layout & Typewriter Custom Overrides */
 @media (max-width: 768px) {
   .typewriter-headline {
-    font-size: 1.35rem; /* Scales font size down on tablets/mobiles */
-    white-space: nowrap; /* Prevents text wrapping to next line */
+    font-size: 1.25rem !important; /* Scales font size down on tablets/mobiles */
+    white-space: nowrap !important; /* Prevents text wrapping to next line */
     overflow: hidden;
     text-overflow: ellipsis;
   }
@@ -2417,8 +2434,8 @@
 
 @media (max-width: 480px) {
   .typewriter-headline {
-    font-size: 1.15rem; /* Scales font size down further on small mobile screens */
-    white-space: nowrap;
+    font-size: 1.05rem !important; /* Scales font size down further on small mobile screens */
+    white-space: nowrap !important;
   }
   .float-badge {
     font-size: 0.72rem;
@@ -2435,5 +2452,43 @@
   .float-badge.b3 {
     right: 5px;
     bottom: -10px;
+  }
+}
+
+/* Mobile Overrides for About Bento Layout & Footer Links */
+@media (max-width: 768px) {
+  .about-story-left,
+  .about-story-right {
+    width: 100%;
+    min-width: 0;
+  }
+  .about-bento-layout {
+    grid-template-columns: 1fr;
+    width: 100%;
+    overflow: hidden;
+  }
+  .about-tabs-container {
+    padding: 24px 20px; /* Reduce padding on mobile */
+  }
+  .about-profile-card {
+    padding: 20px; /* Reduce padding on mobile */
+  }
+  .footer-links {
+    flex-wrap: wrap; /* Prevent links from cutting off by wrapping them */
+    justify-content: center;
+    gap: 12px 20px;
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-tabs-container {
+    padding: 20px 16px; /* Extra reduction for very small screens */
+  }
+  .about-profile-card {
+    padding: 16px; /* Extra reduction for very small screens */
+  }
+  .footer-links {
+    gap: 10px 16px;
   }
 }
