@@ -37,12 +37,15 @@
   box-sizing: border-box;
 }html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }a {
   text-decoration: none;
 }body {
   background: var(--bg);
   font-family: 'DM Sans', sans-serif;
   color: var(--text-dark);
+  max-width: 100%;
   overflow-x: hidden;
 }::-webkit-scrollbar {
   width: 6px;
@@ -2387,5 +2390,50 @@
   }
   .internship-row {
     padding: 16px;
+  }
+}
+
+/* Mobile Layout & Typewriter Custom Overrides */
+@media (max-width: 768px) {
+  .typewriter-headline {
+    font-size: 1.35rem; /* Scales font size down on tablets/mobiles */
+    white-space: nowrap; /* Prevents text wrapping to next line */
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .float-badge.b1 {
+    right: -10px; /* shift badge inward to prevent overflow-x scroll */
+    top: -5px;
+  }
+  .float-badge.b2 {
+    left: -15px; /* shift badge inward to prevent overflow-x scroll */
+    bottom: 60px;
+  }
+  .float-badge.b3 {
+    right: 5px;
+    bottom: -15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .typewriter-headline {
+    font-size: 1.15rem; /* Scales font size down further on small mobile screens */
+    white-space: nowrap;
+  }
+  .float-badge {
+    font-size: 0.72rem;
+    padding: 8px 12px;
+  }
+  .float-badge.b1 {
+    right: -5px;
+    top: -5px;
+  }
+  .float-badge.b2 {
+    left: -5px;
+    bottom: 50px;
+  }
+  .float-badge.b3 {
+    right: 5px;
+    bottom: -10px;
   }
 }
