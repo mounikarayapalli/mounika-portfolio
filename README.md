@@ -12,7 +12,7 @@ Welcome to my portfolio! I am a Computer Science & Engineering student specializ
 ---
 
 ## 💼 Experience & Internships
-* **AI Trainee** | *Calibo AI Academy (Apprenticeship)* (Aug 2026 – Present)
+* **AI Trainee** | *Calibo AI Academy* (Aug 2026 – Present)
   * Developing and deploying AI workflows, model integrations, and intelligent pipeline architectures on the Calibo platform.
 * **Cloud Infrastructure & DevOps Engineer** | *Blackbucks Group (Internship)* (May 2026 – Aug 2026)
   * Provisioned secure Oracle Cloud Infrastructure (OCI) computing nodes, configured network topologies, automated CI/CD pipelines, and containerized applications using Docker.
