@@ -58,6 +58,7 @@ An interactive educational platform for software and hardware training courses.
 ---
 
 ## 🏆 Certifications & Achievements
+* **Manthan: Mini AI Hackathon (Calibo AI Academy)** (Top 7 Finalist, Oct 2026)
 * **Hedera Certified Professional Suite (HCDA, HCF, HBF)** (The Hashgraph Association, 2026)
 * **Human Computer Interaction** (NPTEL Online Certification - IIIT Delhi, 2026)
 * **Blockchain and its Applications** (NPTEL Online Certification - IIT Kharagpur, 2026)
